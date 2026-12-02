@@ -1,0 +1,9 @@
+    1  mkdir js && mkdir css
+    2  cd js
+    3  touch script.js
+    4  echo "//ficheiro de script" > script.js
+    5  cls
+    6  clear
+    7  touch /workspaces/LABINFO-04-26-27/css/style.css
+    8  cd .. && ls -al
+    9  history > cmdsTarefa2.txt
