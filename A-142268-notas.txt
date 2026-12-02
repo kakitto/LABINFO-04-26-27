@@ -1,0 +1,11 @@
+Nome: Kauã Marques Morais Rodrigues´
+NMEC: 142268
+
+
+-----
+
+
+mkdir js && mkdir css
+cd js
+touch script.js
+echo "//ficheiro de script" > script.js
