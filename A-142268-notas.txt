@@ -5,7 +5,16 @@ NMEC: 142268
 -----
 
 
-mkdir js && mkdir css
+js && mkdir css
 cd js
 touch script.js
 echo "//ficheiro de script" > script.js
+cls
+clear
+touch /workspaces/LABINFO-04-26-27/css/style.css
+cd .. && ls -al
+history > cmdsTarefa2.txt
+git clone https://github.com/kakitto/LABINFO-04-26-27.git
+git add .
+git commit -m "4ª tarefa"
+git push -u origin main 

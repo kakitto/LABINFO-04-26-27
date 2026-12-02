@@ -1,91 +1,57 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Teste 4</title>
-
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
-
-    <style>
-        b {
-
-            color: #000;
-
-        }
-
-        input,
-        textarea {
-
-            background-color: #fff;
-            color: #000;
-            border: 1px solid rgba(191, 191, 191, 0.873);
-            border-radius: 5px;
-
-        }
-
-        .btn-primary {
-
-            background-color: oklch(60% .24 240);
-            border-radius: 5px;
-            padding: 6px 2px;
-            border: none;
-
-        }
-
-        .btn-secondary {
-
-            background-color: grey;
-            border-radius: 5px;
-            padding: 6px 2px;
-            border: none;
-
-        }
-    </style>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>teste</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
 </head>
 
-<body style="background-color: #fff;">
-
-
-    <form>
-        <div class="container w-25">
-
-            <div class="row pb-2">
-
-                <b><label for="email">Email</label></b>
-                <input type="email" name="email" id="email">
-
+<body>
+    <div class="container mt-5 w-25">
+        <form class="needs-validation" novalidate>
+            <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" required>
+                <div class="valid-feedback">
+                    Perfeito
+                </div>
+                <div class="invalid-feedback">
+                    Por favor, insira um endereço de email válido.
+                </div>
             </div>
-
-            <div class="row pb-2">
-
-                <b><label for="assunto">Assunto</label></b>
-                <input type="text" name="assunto" id="assunto">
-
+            <div class="mb-3">
+                <label for="Assunto" class="form-label">Assunto</label>
+                <input type="text" class="form-control" id="Assunto" required>
+                <div class="valid-feedback">
+                    Perfeito
+                </div>
+                <div class="invalid-feedback">
+                    Por favor, escreva um assunto.
+                </div>
             </div>
-
-            <div class="row pb-2">
-
-                <b><label for="msg">Mensagem</label></b>
-                <textarea name="msg" id="msg" rows="8"></textarea>
-
+            <div class="mb-3">
+                <label for="Mensagem" class="form-label">Mensagem</label>
+                <textarea class="form-control" id="Mensagem" rows="3" required></textarea>
+                <div class="valid-feedback">
+                    Perfeito
+                </div>
+                <div class="invalid-feedback">
+                    Por favor, escreva uma mensagem.
+                </div>
             </div>
-
-            <div class="row d-flex flex-row pt-3 justify-content-between">
-
-                <button type="submit" class="btn-primary w-25">Enviar</button>
-                <button type="reset" class="btn-secondary w-25">Cancelar</button>
-
+            <div class="d-flex justify-content-between">
+                <button type="submit" class="btn btn-primary">Enviar</button>
+                <button type="reset" class="btn btn-secondary">Cancelar</button>
             </div>
-
-        </div>
-    </form>
-
-    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        </form>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
         crossorigin="anonymous"></script>
+    <script src="js/script.js" defer></script>
 </body>
 
 </html>
